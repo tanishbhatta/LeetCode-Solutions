@@ -42,28 +42,6 @@ Each problem includes a detailed `README.md` explaining the intuition, approach,
 
 ---
 
-## Repository Structure
-
-Solutions are organized by pattern, with each problem in its own folder:
-
-```
-leetcode-solutions/
-├── arrays-hashing/
-│   ├── two-sum/
-│   │   ├── solution.py
-│   │   └── README.md
-│   └── group-anagrams/
-│       ├── solution.py
-│       └── README.md
-├── two-pointers/
-├── sliding-window/
-└── ...
-```
-
-Each problem folder's `README.md` follows the format described below.
-
----
-
 ## Every Solution Includes
 
 - Problem Overview
