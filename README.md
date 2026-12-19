@@ -4,18 +4,26 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)
 
-My LeetCode solutions in C++ and Python, with a writeup for each problem: why the solution works, what it costs, and the mistakes I made getting there.
+My LeetCode solutions in Python and C++. Every problem has a writeup that explains **why** the solution works, what it costs, and the mistakes I made on the way.
 
-I'm a Grade 11 student learning DSA in C++. I solve each problem in VS Code first, then submit it on LeetCode.
+I'm a Grade 11 student learning DSA, moving from Python to C++.
 
 ## Problems
 
-| # | Problem | Difficulty | Pattern | Lang | Writeup |
+| # | Problem | Difficulty | Pattern | Lang | Folder |
 |---:|---|---|---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | Python | [notes](./0001-two-sum/README.md) |
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Python | [notes](./0020-valid-parentheses/README.md) |
-| 167 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two pointers | C++ | [notes](./0167-two-sum-ii/README.md) |
-| … | | | | | |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | Python | [0001](./0001-two-sum/) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Python | [0020](./0020-valid-parentheses/) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map (canonical key) | Python | [0049](./0049-group-anagrams/) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | C++ | [0125](./0125-valid-palindrome/) |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash set | Python | [0128](./0128-longest-consecutive-sequence/) |
+| 167 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two pointers | C++ | [0167](./0167-two-sum-ii/) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash set | Python | [0217](./0217-contains-duplicate/) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix / suffix | Python | [0238](./0238-product-of-array-except-self/) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Frequency count | Python | [0242](./0242-valid-anagram/) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Hash map + sort | Python | [0347](./0347-top-k-frequent-elements/) |
+| 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix sum + hash map | Python | [0560](./0560-subarray-sum-equals-k/) |
+| 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | Circular scan | C++ | [1752](./1752-check-if-array-is-sorted-and-rotated/) |
 
 ## Progress
 
@@ -26,38 +34,36 @@ I'm a Grade 11 student learning DSA in C++. I solve each problem in VS Code firs
 | Hard | 0 |
 | **Total** | **12** |
 
-**Patterns done:** arrays, hashing, stacks, heaps, two pointers
-**In progress:** sliding window
-
-## What each writeup has
-
-1. **Problem in one line**
-2. **Brute force**, and why it's too slow
-3. **Key observation**: the idea that makes it faster
-4. **Invariant**: why the solution can't miss the answer
-5. **Trace** of an example, step by step
-6. **Complexity**, with the reason
-7. **Edge cases**
-8. **My mistakes**: bugs I hit and what caused them
-9. **Transfer**: related problems that use the same idea
+**Patterns so far:** hash map / set, stack, two pointers, prefix sums
+**Next:** more two pointers, then sliding window
 
 ## Structure
 
 ```
-leetcode/
+DSA/
 ├── README.md
 ├── 0001-two-sum/
-│   ├── README.md
+│   ├── README.md        ← writeup
 │   └── solution.py
-├── 0020-valid-parentheses/
+├── 0167-two-sum-ii/
 │   ├── README.md
-│   └── solution.py
-└── 0167-two-sum-ii/
-    ├── README.md
-    └── solution.cpp
+│   └── solution.cpp
+└── ...
 ```
 
-Folders use the 4-digit problem number so they sort in order.
+Folders use the 4-digit problem number, so they sort in LeetCode order.
+
+## What a writeup covers
+
+1. **Problem in one line**
+2. **Brute force**, and why it's too slow
+3. **Key observation**: the idea that makes it faster
+4. **Why it works**: the invariant
+5. **Trace** of an example, step by step
+6. **Complexity**, with the reason
+7. **Edge cases**
+8. **My mistakes**, where I have them
+9. **Transfer**: related problems that use the same idea
 
 ---
 

@@ -46,6 +46,8 @@ Checking first means `seen` never contains the current element, so a number can'
 
 ## Code
 
+Accepted LeetCode version. `solution.py` in this folder is an earlier local version with the same idea (`value_checker` instead of `seen`) and a small test at the bottom.
+
 ```python
 class Solution(object):
     def twoSum(self, nums, target):

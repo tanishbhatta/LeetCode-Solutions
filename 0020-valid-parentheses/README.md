@@ -46,6 +46,8 @@ The code handles the first with `if stk and ...` and the second with the final `
 
 ## Code
 
+Accepted LeetCode version. `solution.py` in this folder is an **earlier attempt** that pairs the first bracket with the last one, which fails on inputs like `"()[]"`. See "My mistakes" below.
+
 ```python
 class Solution(object):
     def isValid(self, s):
@@ -110,6 +112,10 @@ Invalid: `s = "([)]"`
 | Nested | `"{[]}"` | `True` |
 | Side by side | `"()[]{}"` | `True` |
 | Odd length | `"(()"` | `False` (an odd length can never be valid, a possible early exit) |
+
+## My mistakes
+
+- **First attempt (`solution.py`):** matched brackets from the two ends of the string (first with last). That only works for fully nested input like `"({[]})"`. `"()[]"` is valid but its first and last characters are `(` and `]`. The fix was realizing a closer must match the **most recent** opener, not the outermost one, which is what a stack tracks.
 
 ## Transfer
 
