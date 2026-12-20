@@ -13,6 +13,7 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 | # | Problem | Difficulty | Pattern | Lang | Folder |
 |---:|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash map | Python | [0001](./0001-two-sum/) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Sort + two pointers | C++ | [0015](./0015-3sum/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Python | [0020](./0020-valid-parentheses/) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map (canonical key) | Python | [0049](./0049-group-anagrams/) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | C++ | [0125](./0125-valid-palindrome/) |
@@ -30,9 +31,9 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 | Difficulty | Solved |
 |---|---:|
 | Easy | 6 |
-| Medium | 6 |
+| Medium | 7 |
 | Hard | 0 |
-| **Total** | **12** |
+| **Total** | **13** |
 
 **Patterns so far:** hash map / set, stack, two pointers, prefix sums
 **Next:** more two pointers, then sliding window
