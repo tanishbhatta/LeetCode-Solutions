@@ -17,6 +17,7 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 | 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Sort + two pointers | C++ | [0015](./0015-3sum/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | Python | [0020](./0020-valid-parentheses/) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map (canonical key) | Python | [0049](./0049-group-anagrams/) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | One pass (min so far) | C++ | [0121](./0121-best-time-to-buy-and-sell-stock/) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | C++ | [0125](./0125-valid-palindrome/) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash set | Python | [0128](./0128-longest-consecutive-sequence/) |
 | 167 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two pointers | C++ | [0167](./0167-two-sum-ii/) |
@@ -31,10 +32,10 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 
 | Difficulty | Solved |
 |---|---:|
-| Easy | 6 |
+| Easy | 7 |
 | Medium | 8 |
 | Hard | 0 |
-| **Total** | **14** |
+| **Total** | **15** |
 
 **Patterns so far:** hash map / set, stack, two pointers, prefix sums
 **Next:** sliding window
