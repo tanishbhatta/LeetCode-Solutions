@@ -26,19 +26,20 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Frequency count | Python | [0242](./0242-valid-anagram/) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Hash map + sort | Python | [0347](./0347-top-k-frequent-elements/) |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Prefix sum + hash map | Python | [0560](./0560-subarray-sum-equals-k/) |
+| 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding window (fixed) | C++ | [0643](./0643-maximum-average-subarray-i/) |
 | 1752 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | Circular scan | C++ | [1752](./1752-check-if-array-is-sorted-and-rotated/) |
 
 ## Progress
 
 | Difficulty | Solved |
 |---|---:|
-| Easy | 7 |
+| Easy | 8 |
 | Medium | 8 |
 | Hard | 0 |
-| **Total** | **15** |
+| **Total** | **16** |
 
-**Patterns so far:** hash map / set, stack, two pointers, prefix sums
-**Next:** sliding window
+**Patterns so far:** hash map / set, stack, two pointers, prefix sums, sliding window (fixed)
+**Next:** sliding window (variable size)
 
 ## Structure
 
