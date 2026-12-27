@@ -21,6 +21,7 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | C++ | [0125](./0125-valid-palindrome/) |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash set | Python | [0128](./0128-longest-consecutive-sequence/) |
 | 167 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Two pointers | C++ | [0167](./0167-two-sum-ii/) |
+| 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | Sliding window (variable) | C++ | [0209](./0209-minimum-size-subarray-sum/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash set | Python | [0217](./0217-contains-duplicate/) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Prefix / suffix | Python | [0238](./0238-product-of-array-except-self/) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Frequency count | Python | [0242](./0242-valid-anagram/) |
@@ -34,12 +35,12 @@ I'm a Grade 11 student learning DSA, moving from Python to C++.
 | Difficulty | Solved |
 |---|---:|
 | Easy | 8 |
-| Medium | 8 |
+| Medium | 9 |
 | Hard | 0 |
-| **Total** | **16** |
+| **Total** | **17** |
 
-**Patterns so far:** hash map / set, stack, two pointers, prefix sums, sliding window (fixed)
-**Next:** sliding window (variable size)
+**Patterns so far:** hash map / set, stack, two pointers, prefix sums, sliding window
+**Next:** sliding window with a hash map
 
 ## Structure
 
