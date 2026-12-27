@@ -41,3 +41,15 @@ All numbers are positive, so adding one always makes the sum bigger and dropping
 | The whole array is the answer | `1 2 3 4 5`, target 15 | 5 |
 | One number needs many drops | `1 1 1 1 10`, target 10 | 1 |
 | Sum goes past the target | `1 2 3 99 50 1`, target 100 | 2 |
+
+## My mistakes
+
+- Checked for a sum equal to the target. The problem says at least.
+- Stopped the loop when the last number entered, so the last window was never shrunk.
+- Saved the length after dropping, when the window was no longer big enough.
+- Kept patching index bugs. It worked once I rebuilt it in four small steps: enter, leave, save the best, handle no answer.
+
+## Transfer
+
+- **643. Maximum Average Subarray I:** the same idea with a fixed window size.
+- **3. Longest Substring Without Repeating Characters:** the window also grows and shrinks, but the rule is about repeats instead of a sum.
