@@ -56,8 +56,6 @@ DSA/
 └── ...
 ```
 
-Folders use the 4-digit problem number, so they sort in LeetCode order.
-
 ## What a writeup covers
 
 1. **Problem in one line**
